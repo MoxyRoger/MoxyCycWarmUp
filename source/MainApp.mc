@@ -76,6 +76,7 @@ const DURATION_DEFAULT = 60;
 const STEPSIZE_DEFAULT = 20;
 const INITLOAD_DEFAULT = 60;
 var IS_FEC_NATIVE = false;
+var IS_PWR_NATIVE = false;
 
 class MoxyStepTest extends Application.AppBase {
     hidden var mTimer;
@@ -106,6 +107,13 @@ class MoxyStepTest extends Application.AppBase {
         if (Toybox.AntPlus has :FitnessEquipment) {
             IS_FEC_NATIVE = true;
         }
+        if (Toybox.AntPlus has :BikePower) {
+            IS_PWR_NATIVE = true;
+            System.println("Yes Power");
+        }
+        else {
+            System.println("No Power");
+        }
     }
 
     // onStart() is called on application start up
@@ -114,16 +122,14 @@ class MoxyStepTest extends Application.AppBase {
         if (IS_FEC_NATIVE) {
             mFEC = new MyFitnessEquipmentListener();
             mFECControl = new AntPlus.FitnessEquipment(mFEC);
-            System.println("yes it has");
         }
         else {
             mFEC = new FECTrainer();
             mFECControl = mFEC;
-            System.println("no it has not");
         }
         
         mViewAlert = new ViewAlert(mMO2);
-
+        
         Sensor.setEnabledSensors([Sensor.SENSOR_HEARTRATE,
                                   Sensor.SENSOR_BIKECADENCE,
                                   Sensor.SENSOR_BIKESPEED,
@@ -162,7 +168,7 @@ class MoxyStepTest extends Application.AppBase {
     function onTimerCallback() {
 		if (mFitContrib != null) {
 			if (mActivity != null) {
-				mFitContrib.compute(mMO2);
+				mFitContrib.compute(mMO2, mFEC);
 			}
 		}
         checkStepTime();

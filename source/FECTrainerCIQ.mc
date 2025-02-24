@@ -8,8 +8,9 @@ class FECTrainer extends Ant.GenericChannel
     var is_first_msg = true;
     var deviceNumber = 0;
     var deviceMfg = 0;
-    var instPower = 0;
+    var fecPower;
     var fecSpeed;
+    var fecCadence;
     var targPower = 0;
     var ackSequence = SEND_INIT;        // controlled by MainApp and Internally
 
@@ -41,7 +42,7 @@ class FECTrainer extends Ant.GenericChannel
 
     function reset() {
         is_first_msg = true;
-        instPower = 0;
+        fecPower = 0;
     }
 
     function goToSearch() {
@@ -135,7 +136,8 @@ class FECTrainer extends Ant.GenericChannel
                     fecSpeed = (payload[4] + payload[5]*256) * 3.6 / 1000;     // kph
                     break;
                 case 0x19:                                                      // Specific Trainer Data Page
-                    instPower = payload[5] + (payload[6] & 0x0F) * 256;         // watts
+                    fecPower = payload[5] + (payload[6] & 0x0F) * 256;         // watts
+                    fecCadence = payload[2];
                     break;
                 case 0x50:                                                      // Mfg ID Common Data Page
 				    if (deviceMfg != payload[4]) {

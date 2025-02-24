@@ -37,688 +37,671 @@ class MCycView0 extends Ui.View {
     [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 15; @position = 15; @symbol_vardef = [mVerShowTime,15,15,27]; ]
     protected
     var mVerShowTime;
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 16; @position = 15; @symbol_vardef = [mHasPower,16,15,24]; ]
-    protected
-    var mHasPower;
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 17; @position = 15; @symbol_vardef = [mIndRad,17,15,22]; ]
+    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 16; @position = 15; @symbol_vardef = [mIndRad,16,15,22]; ]
     protected
     var mIndRad = 7;
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 19; @symbol_functiondef = [initialize,19,13,23]; @symbol_param<0> = [mo2,19,24,27]; @symbol_param<1> = [fec,19,29,32]; @symbol_param<2> = [alert,19,34,39]; ]
+    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 18; @symbol_functiondef = [initialize,18,13,23]; @symbol_param<0> = [mo2,18,24,27]; @symbol_param<1> = [fec,18,29,32]; @symbol_param<2> = [alert,18,34,39]; ]
     function initialize(mo2, fec, alert) as Void {
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_19_41_30_4_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 20 8 ]
-        symbol [ View %tmp.2 20 8 12 ];
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_18_41_23_4_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 19 8 ]
+        symbol [ View %tmp.2 19 8 12 ];
         %tmp.2 = getv ? :View;
-        symbol [ initialize %tmp.3 20 13 23 ];
+        symbol [ initialize %tmp.3 19 13 23 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 21 8 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 20 8 ]
         %tmp.4 = lgetv %mo2;
-        symbol [ mo2 %tmp.4 21 15 18 ];
-        symbol [ mMO2 ? 21 8 12 ];
+        symbol [ mo2 %tmp.4 20 15 18 ];
+        symbol [ mMO2 ? 20 8 12 ];
         putv self :mMO2 %tmp.4;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 22 8 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 21 8 ]
         %tmp.5 = lgetv %fec;
-        symbol [ fec %tmp.5 22 15 18 ];
-        symbol [ mFEC ? 22 8 12 ];
+        symbol [ fec %tmp.5 21 15 18 ];
+        symbol [ mFEC ? 21 8 12 ];
         putv self :mFEC %tmp.5;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 23 8 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 22 8 ]
         %tmp.6 = lgetv %alert;
-        symbol [ alert %tmp.6 23 21 26 ];
-        symbol [ mViewAlert ? 23 8 18 ];
+        symbol [ alert %tmp.6 22 21 26 ];
+        symbol [ mViewAlert ? 22 8 18 ];
         putv self :mViewAlert %tmp.6;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 24 8 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_stmt:
-        symbol [ Act %tmp.7 24 11 14 ];
-        %tmp.7 = getm $.Toybox.Activity;
-        symbol [ getActivityInfo %tmp.8 24 15 30 ];
-        %tmp.8 = getv function %tmp.7 :getActivityInfo;
-        %tmp.9 = invoke %tmp.7 %tmp.8();
-        %tmp.11 = const :currentPower;
-        %tmp.12 = canhazplz %tmp.9 %tmp.11;
-        bf %tmp.12 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_else_false;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_52_26_5_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 25 6 ]
-        %tmp.13 = true;
-        symbol [ mHasPower ? 25 6 15 ];
-        putv self :mHasPower %tmp.13;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_52_26_5_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_else_false:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_27_10_29_5_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 28 6 ]
-        %tmp.14 = false;
-        symbol [ mHasPower ? 28 6 15 ];
-        putv self :mHasPower %tmp.14;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_27_10_29_5_stop:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_24_8_29_5_if_end:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_19_41_30_4_stop:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_18_41_23_4_stop:
     }
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 32; @symbol_functiondef = [onLayout,32,13,21]; @symbol_param<0> = [dc,32,22,24]; ]
+    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 25; @symbol_functiondef = [onLayout,25,13,21]; @symbol_param<0> = [dc,25,22,24]; ]
     function onLayout(dc) {
     }
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 38; @symbol_functiondef = [onShow,38,13,19]; ]
+    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 31; @symbol_functiondef = [onShow,31,13,19]; ]
     function onShow() {
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_22_43_4_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 39 8 ]
-        symbol [ Ui %tmp.1 39 19 21 ];
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_31_22_36_4_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 32 8 ]
+        symbol [ Ui %tmp.1 32 19 21 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.2 39 22 34 ];
+        symbol [ loadResource %tmp.2 32 22 34 ];
         %tmp.2 = getv function %tmp.1 :loadResource;
-        symbol [ Rez %tmp.4 39 35 38 ];
+        symbol [ Rez %tmp.4 32 35 38 ];
         %tmp.4 = getv ? :Rez;
-        symbol [ Strings %tmp.5 39 39 46 ];
+        symbol [ Strings %tmp.5 32 39 46 ];
         %tmp.5 = getv %tmp.4 :Strings;
-        symbol [ AppName %tmp.6 39 47 54 ];
+        symbol [ AppName %tmp.6 32 47 54 ];
         %tmp.6 = getv %tmp.5 :AppName;
         %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
-        symbol [ mVersion ? 39 8 16 ];
+        symbol [ mVersion ? 32 8 16 ];
         putv self :mVersion %tmp.7;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 40 8 ]
-        symbol [ mVersion %tmp.8 40 8 16 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 33 8 ]
+        symbol [ mVersion %tmp.8 33 8 16 ];
         %tmp.8 = getv self :mVersion;
         %tmp.9 = " ";
         %tmp.10 = add %tmp.8 %tmp.9;
-        symbol [ mVersion ? 40 8 16 ];
+        symbol [ mVersion ? 33 8 16 ];
         putv self :mVersion dup %tmp.10;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 41 8 ]
-        symbol [ mVersion %tmp.11 41 8 16 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 34 8 ]
+        symbol [ mVersion %tmp.11 34 8 16 ];
         %tmp.11 = getv self :mVersion;
-        symbol [ Ui %tmp.12 41 20 22 ];
+        symbol [ Ui %tmp.12 34 20 22 ];
         %tmp.12 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.13 41 23 35 ];
+        symbol [ loadResource %tmp.13 34 23 35 ];
         %tmp.13 = getv function %tmp.12 :loadResource;
-        symbol [ Rez %tmp.15 41 36 39 ];
+        symbol [ Rez %tmp.15 34 36 39 ];
         %tmp.15 = getv ? :Rez;
-        symbol [ Strings %tmp.16 41 40 47 ];
+        symbol [ Strings %tmp.16 34 40 47 ];
         %tmp.16 = getv %tmp.15 :Strings;
-        symbol [ AppVersion %tmp.17 41 48 58 ];
+        symbol [ AppVersion %tmp.17 34 48 58 ];
         %tmp.17 = getv %tmp.16 :AppVersion;
         %tmp.18 = invoke %tmp.12 %tmp.13(%tmp.17);
         %tmp.19 = add %tmp.11 %tmp.18;
-        symbol [ mVersion ? 41 8 16 ];
+        symbol [ mVersion ? 34 8 16 ];
         putv self :mVersion dup %tmp.19;
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 42 8 ]
-        symbol [ Sys %tmp.20 42 23 26 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 35 8 ]
+        symbol [ Sys %tmp.20 35 23 26 ];
         %tmp.20 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.21 42 27 35 ];
+        symbol [ getTimer %tmp.21 35 27 35 ];
         %tmp.21 = getv function %tmp.20 :getTimer;
         %tmp.22 = invoke %tmp.20 %tmp.21();
-        symbol [ mVerShowTime ? 42 8 20 ];
+        symbol [ mVerShowTime ? 35 8 20 ];
         putv self :mVerShowTime %tmp.22;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_22_43_4_stop:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_31_22_36_4_stop:
     }
-    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 45; @symbol_functiondef = [onUpdate,45,13,21]; @symbol_param<0> = [dc,45,22,24]; ]
+    [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 38; @symbol_functiondef = [onUpdate,38,13,21]; @symbol_param<0> = [dc,38,22,24]; ]
     function onUpdate(dc) {
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 46 2 ]
-        symbol [ View %tmp.2 46 2 6 ];
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 39 2 ]
+        symbol [ View %tmp.2 39 2 6 ];
         %tmp.2 = getv ? :View;
-        symbol [ onUpdate %tmp.3 46 7 15 ];
+        symbol [ onUpdate %tmp.3 39 7 15 ];
         %tmp.3 = getv function %tmp.2 :onUpdate;
         %tmp.4 = lgetv %dc;
-        symbol [ dc %tmp.4 46 16 18 ];
+        symbol [ dc %tmp.4 39 16 18 ];
         invoke %tmp.2 %tmp.3(%tmp.4);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 48 2 ]
-        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_stop" ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 41 2 ]
+        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_stop" ]
         %width.1 = local;
-        symbol [ width %width.1 48 6 11 ];
+        symbol [ width %width.1 41 6 11 ];
         %tmp.5 = lgetv %dc;
-        symbol [ dc %tmp.5 48 14 16 ];
-        symbol [ getWidth %tmp.6 48 17 25 ];
+        symbol [ dc %tmp.5 41 14 16 ];
+        symbol [ getWidth %tmp.6 41 17 25 ];
         %tmp.6 = getv function %tmp.5 :getWidth;
         %tmp.7 = invoke %tmp.5 %tmp.6();
         lputv %width.1 %tmp.7;
-        symbol [ width %width.1 48 6 11 ];
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 50 2 ]
+        symbol [ width %width.1 41 6 11 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 43 2 ]
         %tmp.8 = lgetv %dc;
-        symbol [ dc %tmp.8 50 2 4 ];
-        symbol [ setColor %tmp.9 50 5 13 ];
+        symbol [ dc %tmp.8 43 2 4 ];
+        symbol [ setColor %tmp.9 43 5 13 ];
         %tmp.9 = getv function %tmp.8 :setColor;
-        symbol [ Gfx %tmp.10 50 14 17 ];
+        symbol [ Gfx %tmp.10 43 14 17 ];
         %tmp.10 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.11 50 18 29 ];
+        symbol [ COLOR_WHITE %tmp.11 43 18 29 ];
         %tmp.11 = getv %tmp.10 :COLOR_WHITE;
-        symbol [ Gfx %tmp.12 50 31 34 ];
+        symbol [ Gfx %tmp.12 43 31 34 ];
         %tmp.12 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.13 50 35 46 ];
+        symbol [ COLOR_WHITE %tmp.13 43 35 46 ];
         %tmp.13 = getv %tmp.12 :COLOR_WHITE;
         invoke %tmp.8 %tmp.9(%tmp.11, %tmp.13);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 51 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 44 2 ]
         %tmp.14 = lgetv %dc;
-        symbol [ dc %tmp.14 51 2 4 ];
-        symbol [ clear %tmp.15 51 5 10 ];
+        symbol [ dc %tmp.14 44 2 4 ];
+        symbol [ clear %tmp.15 44 5 10 ];
         %tmp.15 = getv function %tmp.14 :clear;
         invoke %tmp.14 %tmp.15();
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 53 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 46 2 ]
         %tmp.16 = lgetv %dc;
-        symbol [ dc %tmp.16 53 2 4 ];
-        symbol [ setColor %tmp.17 53 5 13 ];
+        symbol [ dc %tmp.16 46 2 4 ];
+        symbol [ setColor %tmp.17 46 5 13 ];
         %tmp.17 = getv function %tmp.16 :setColor;
-        symbol [ Gfx %tmp.18 53 14 17 ];
+        symbol [ Gfx %tmp.18 46 14 17 ];
         %tmp.18 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.19 53 18 29 ];
+        symbol [ COLOR_GREEN %tmp.19 46 18 29 ];
         %tmp.19 = getv %tmp.18 :COLOR_GREEN;
-        symbol [ Gfx %tmp.20 53 31 34 ];
+        symbol [ Gfx %tmp.20 46 31 34 ];
         %tmp.20 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.21 53 35 46 ];
+        symbol [ COLOR_GREEN %tmp.21 46 35 46 ];
         %tmp.21 = getv %tmp.20 :COLOR_GREEN;
         invoke %tmp.16 %tmp.17(%tmp.19, %tmp.21);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 54 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 47 2 ]
         %tmp.22 = lgetv %dc;
-        symbol [ dc %tmp.22 54 2 4 ];
-        symbol [ fillRectangle %tmp.23 54 5 18 ];
+        symbol [ dc %tmp.22 47 2 4 ];
+        symbol [ fillRectangle %tmp.23 47 5 18 ];
         %tmp.23 = getv function %tmp.22 :fillRectangle;
         %tmp.24 = 0;
-        symbol [ device %tmp.25 54 22 28 ];
+        symbol [ device %tmp.25 47 22 28 ];
         %tmp.25 = getm $.View0DeviceVars;
-        symbol [ LineY %tmp.26 54 29 34 ];
+        symbol [ LineY %tmp.26 47 29 34 ];
         %tmp.26 = getv %tmp.25 :LineY;
         %tmp.27 = lgetv %width.1;
-        symbol [ width %tmp.27 54 36 41 ];
-        symbol [ device %tmp.28 54 43 49 ];
+        symbol [ width %tmp.27 47 36 41 ];
+        symbol [ device %tmp.28 47 43 49 ];
         %tmp.28 = getm $.View0DeviceVars;
-        symbol [ LineH %tmp.29 54 50 55 ];
+        symbol [ LineH %tmp.29 47 50 55 ];
         %tmp.29 = getv %tmp.28 :LineH;
         invoke %tmp.22 %tmp.23(%tmp.24, %tmp.26, %tmp.27, %tmp.29);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 55 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 48 2 ]
         %tmp.30 = lgetv %dc;
-        symbol [ dc %tmp.30 55 2 4 ];
-        symbol [ setColor %tmp.31 55 5 13 ];
+        symbol [ dc %tmp.30 48 2 4 ];
+        symbol [ setColor %tmp.31 48 5 13 ];
         %tmp.31 = getv function %tmp.30 :setColor;
-        symbol [ Gfx %tmp.32 55 14 17 ];
+        symbol [ Gfx %tmp.32 48 14 17 ];
         %tmp.32 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.33 55 18 29 ];
+        symbol [ COLOR_BLACK %tmp.33 48 18 29 ];
         %tmp.33 = getv %tmp.32 :COLOR_BLACK;
-        symbol [ Gfx %tmp.34 55 31 34 ];
+        symbol [ Gfx %tmp.34 48 31 34 ];
         %tmp.34 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.35 55 35 52 ];
+        symbol [ COLOR_TRANSPARENT %tmp.35 48 35 52 ];
         %tmp.35 = getv %tmp.34 :COLOR_TRANSPARENT;
         invoke %tmp.30 %tmp.31(%tmp.33, %tmp.35);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 56 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 49 2 ]
         %tmp.36 = lgetv %dc;
-        symbol [ dc %tmp.36 56 2 4 ];
-        symbol [ drawCircle %tmp.37 56 5 15 ];
+        symbol [ dc %tmp.36 49 2 4 ];
+        symbol [ drawCircle %tmp.37 49 5 15 ];
         %tmp.37 = getv function %tmp.36 :drawCircle;
-        symbol [ device %tmp.38 56 16 22 ];
+        symbol [ device %tmp.38 49 16 22 ];
         %tmp.38 = getm $.View0DeviceVars;
-        symbol [ MO2X %tmp.39 56 23 27 ];
+        symbol [ MO2X %tmp.39 49 23 27 ];
         %tmp.39 = getv %tmp.38 :MO2X;
-        symbol [ device %tmp.40 56 29 35 ];
+        symbol [ device %tmp.40 49 29 35 ];
         %tmp.40 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.41 56 36 46 ];
+        symbol [ IndicatorY %tmp.41 49 36 46 ];
         %tmp.41 = getv %tmp.40 :IndicatorY;
-        symbol [ mIndRad %tmp.43 56 48 55 ];
+        symbol [ mIndRad %tmp.43 49 48 55 ];
         %tmp.43 = getv ? :mIndRad;
         invoke %tmp.36 %tmp.37(%tmp.39, %tmp.41, %tmp.43);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 57 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 50 2 ]
         %tmp.44 = lgetv %dc;
-        symbol [ dc %tmp.44 57 2 4 ];
-        symbol [ drawText %tmp.45 57 5 13 ];
+        symbol [ dc %tmp.44 50 2 4 ];
+        symbol [ drawText %tmp.45 50 5 13 ];
         %tmp.45 = getv function %tmp.44 :drawText;
-        symbol [ device %tmp.46 57 14 20 ];
+        symbol [ device %tmp.46 50 14 20 ];
         %tmp.46 = getm $.View0DeviceVars;
-        symbol [ MO2X %tmp.47 57 21 25 ];
+        symbol [ MO2X %tmp.47 50 21 25 ];
         %tmp.47 = getv %tmp.46 :MO2X;
-        symbol [ device %tmp.48 57 27 33 ];
+        symbol [ device %tmp.48 50 27 33 ];
         %tmp.48 = getm $.View0DeviceVars;
-        symbol [ LabelY %tmp.49 57 34 40 ];
+        symbol [ LabelY %tmp.49 50 34 40 ];
         %tmp.49 = getv %tmp.48 :LabelY;
-        symbol [ device %tmp.50 57 42 48 ];
+        symbol [ device %tmp.50 50 42 48 ];
         %tmp.50 = getm $.View0DeviceVars;
-        symbol [ LabelFont %tmp.51 57 49 58 ];
+        symbol [ LabelFont %tmp.51 50 49 58 ];
         %tmp.51 = getv %tmp.50 :LabelFont;
         %tmp.52 = "MO2";
-        symbol [ Gfx %tmp.53 57 67 70 ];
+        symbol [ Gfx %tmp.53 50 67 70 ];
         %tmp.53 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.54 57 71 90 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.54 50 71 90 ];
         %tmp.54 = getv %tmp.53 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.44 %tmp.45(%tmp.47, %tmp.49, %tmp.51, %tmp.52, %tmp.54);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 58 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 51 2 ]
         %tmp.55 = lgetv %dc;
-        symbol [ dc %tmp.55 58 2 4 ];
-        symbol [ drawCircle %tmp.56 58 5 15 ];
+        symbol [ dc %tmp.55 51 2 4 ];
+        symbol [ drawCircle %tmp.56 51 5 15 ];
         %tmp.56 = getv function %tmp.55 :drawCircle;
-        symbol [ device %tmp.57 58 16 22 ];
+        symbol [ device %tmp.57 51 16 22 ];
         %tmp.57 = getm $.View0DeviceVars;
-        symbol [ HRX %tmp.58 58 23 26 ];
+        symbol [ HRX %tmp.58 51 23 26 ];
         %tmp.58 = getv %tmp.57 :HRX;
-        symbol [ device %tmp.59 58 28 34 ];
+        symbol [ device %tmp.59 51 28 34 ];
         %tmp.59 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.60 58 35 45 ];
+        symbol [ IndicatorY %tmp.60 51 35 45 ];
         %tmp.60 = getv %tmp.59 :IndicatorY;
-        symbol [ mIndRad %tmp.62 58 47 54 ];
+        symbol [ mIndRad %tmp.62 51 47 54 ];
         %tmp.62 = getv ? :mIndRad;
         invoke %tmp.55 %tmp.56(%tmp.58, %tmp.60, %tmp.62);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 59 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 52 2 ]
         %tmp.63 = lgetv %dc;
-        symbol [ dc %tmp.63 59 2 4 ];
-        symbol [ drawText %tmp.64 59 5 13 ];
+        symbol [ dc %tmp.63 52 2 4 ];
+        symbol [ drawText %tmp.64 52 5 13 ];
         %tmp.64 = getv function %tmp.63 :drawText;
-        symbol [ device %tmp.65 59 14 20 ];
+        symbol [ device %tmp.65 52 14 20 ];
         %tmp.65 = getm $.View0DeviceVars;
-        symbol [ HRX %tmp.66 59 21 24 ];
+        symbol [ HRX %tmp.66 52 21 24 ];
         %tmp.66 = getv %tmp.65 :HRX;
-        symbol [ device %tmp.67 59 26 32 ];
+        symbol [ device %tmp.67 52 26 32 ];
         %tmp.67 = getm $.View0DeviceVars;
-        symbol [ LabelY %tmp.68 59 33 39 ];
+        symbol [ LabelY %tmp.68 52 33 39 ];
         %tmp.68 = getv %tmp.67 :LabelY;
-        symbol [ device %tmp.69 59 41 47 ];
+        symbol [ device %tmp.69 52 41 47 ];
         %tmp.69 = getm $.View0DeviceVars;
-        symbol [ LabelFont %tmp.70 59 48 57 ];
+        symbol [ LabelFont %tmp.70 52 48 57 ];
         %tmp.70 = getv %tmp.69 :LabelFont;
         %tmp.71 = "HR";
-        symbol [ Gfx %tmp.72 59 65 68 ];
+        symbol [ Gfx %tmp.72 52 65 68 ];
         %tmp.72 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.73 59 69 88 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.73 52 69 88 ];
         %tmp.73 = getv %tmp.72 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.63 %tmp.64(%tmp.66, %tmp.68, %tmp.70, %tmp.71, %tmp.73);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 60 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 53 2 ]
         %tmp.74 = lgetv %dc;
-        symbol [ dc %tmp.74 60 2 4 ];
-        symbol [ drawCircle %tmp.75 60 5 15 ];
+        symbol [ dc %tmp.74 53 2 4 ];
+        symbol [ drawCircle %tmp.75 53 5 15 ];
         %tmp.75 = getv function %tmp.74 :drawCircle;
-        symbol [ device %tmp.76 60 16 22 ];
+        symbol [ device %tmp.76 53 16 22 ];
         %tmp.76 = getm $.View0DeviceVars;
-        symbol [ FECX %tmp.77 60 23 27 ];
+        symbol [ FECX %tmp.77 53 23 27 ];
         %tmp.77 = getv %tmp.76 :FECX;
-        symbol [ device %tmp.78 60 29 35 ];
+        symbol [ device %tmp.78 53 29 35 ];
         %tmp.78 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.79 60 36 46 ];
+        symbol [ IndicatorY %tmp.79 53 36 46 ];
         %tmp.79 = getv %tmp.78 :IndicatorY;
-        symbol [ mIndRad %tmp.81 60 48 55 ];
+        symbol [ mIndRad %tmp.81 53 48 55 ];
         %tmp.81 = getv ? :mIndRad;
         invoke %tmp.74 %tmp.75(%tmp.77, %tmp.79, %tmp.81);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 61 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 54 2 ]
         %tmp.82 = lgetv %dc;
-        symbol [ dc %tmp.82 61 2 4 ];
-        symbol [ drawText %tmp.83 61 5 13 ];
+        symbol [ dc %tmp.82 54 2 4 ];
+        symbol [ drawText %tmp.83 54 5 13 ];
         %tmp.83 = getv function %tmp.82 :drawText;
-        symbol [ device %tmp.84 61 14 20 ];
+        symbol [ device %tmp.84 54 14 20 ];
         %tmp.84 = getm $.View0DeviceVars;
-        symbol [ FECX %tmp.85 61 21 25 ];
+        symbol [ FECX %tmp.85 54 21 25 ];
         %tmp.85 = getv %tmp.84 :FECX;
-        symbol [ device %tmp.86 61 27 33 ];
+        symbol [ device %tmp.86 54 27 33 ];
         %tmp.86 = getm $.View0DeviceVars;
-        symbol [ LabelY %tmp.87 61 34 40 ];
+        symbol [ LabelY %tmp.87 54 34 40 ];
         %tmp.87 = getv %tmp.86 :LabelY;
-        symbol [ device %tmp.88 61 42 48 ];
+        symbol [ device %tmp.88 54 42 48 ];
         %tmp.88 = getm $.View0DeviceVars;
-        symbol [ LabelFont %tmp.89 61 49 58 ];
+        symbol [ LabelFont %tmp.89 54 49 58 ];
         %tmp.89 = getv %tmp.88 :LabelFont;
         %tmp.90 = "FEC";
-        symbol [ Gfx %tmp.91 61 67 70 ];
+        symbol [ Gfx %tmp.91 54 67 70 ];
         %tmp.91 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.92 61 71 90 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.92 54 71 90 ];
         %tmp.92 = getv %tmp.91 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.82 %tmp.83(%tmp.85, %tmp.87, %tmp.89, %tmp.90, %tmp.92);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 62 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 55 2 ]
         %tmp.93 = lgetv %dc;
-        symbol [ dc %tmp.93 62 2 4 ];
-        symbol [ drawCircle %tmp.94 62 5 15 ];
+        symbol [ dc %tmp.93 55 2 4 ];
+        symbol [ drawCircle %tmp.94 55 5 15 ];
         %tmp.94 = getv function %tmp.93 :drawCircle;
-        symbol [ device %tmp.95 62 16 22 ];
+        symbol [ device %tmp.95 55 16 22 ];
         %tmp.95 = getm $.View0DeviceVars;
-        symbol [ PowerX %tmp.96 62 23 29 ];
+        symbol [ PowerX %tmp.96 55 23 29 ];
         %tmp.96 = getv %tmp.95 :PowerX;
-        symbol [ device %tmp.97 62 31 37 ];
+        symbol [ device %tmp.97 55 31 37 ];
         %tmp.97 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.98 62 38 48 ];
+        symbol [ IndicatorY %tmp.98 55 38 48 ];
         %tmp.98 = getv %tmp.97 :IndicatorY;
-        symbol [ mIndRad %tmp.100 62 50 57 ];
+        symbol [ mIndRad %tmp.100 55 50 57 ];
         %tmp.100 = getv ? :mIndRad;
         invoke %tmp.93 %tmp.94(%tmp.96, %tmp.98, %tmp.100);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 63 2 ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 56 2 ]
         %tmp.101 = lgetv %dc;
-        symbol [ dc %tmp.101 63 2 4 ];
-        symbol [ drawText %tmp.102 63 5 13 ];
+        symbol [ dc %tmp.101 56 2 4 ];
+        symbol [ drawText %tmp.102 56 5 13 ];
         %tmp.102 = getv function %tmp.101 :drawText;
-        symbol [ device %tmp.103 63 14 20 ];
+        symbol [ device %tmp.103 56 14 20 ];
         %tmp.103 = getm $.View0DeviceVars;
-        symbol [ PowerX %tmp.104 63 21 27 ];
+        symbol [ PowerX %tmp.104 56 21 27 ];
         %tmp.104 = getv %tmp.103 :PowerX;
-        symbol [ device %tmp.105 63 29 35 ];
+        symbol [ device %tmp.105 56 29 35 ];
         %tmp.105 = getm $.View0DeviceVars;
-        symbol [ LabelY %tmp.106 63 36 42 ];
+        symbol [ LabelY %tmp.106 56 36 42 ];
         %tmp.106 = getv %tmp.105 :LabelY;
-        symbol [ device %tmp.107 63 44 50 ];
+        symbol [ device %tmp.107 56 44 50 ];
         %tmp.107 = getm $.View0DeviceVars;
-        symbol [ LabelFont %tmp.108 63 51 60 ];
+        symbol [ LabelFont %tmp.108 56 51 60 ];
         %tmp.108 = getv %tmp.107 :LabelFont;
         %tmp.109 = "PWR";
-        symbol [ Gfx %tmp.110 63 69 72 ];
+        symbol [ Gfx %tmp.110 56 69 72 ];
         %tmp.110 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.111 63 73 92 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.111 56 73 92 ];
         %tmp.111 = getv %tmp.110 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.101 %tmp.102(%tmp.104, %tmp.106, %tmp.108, %tmp.109, %tmp.111);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 65 2 ]
-        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_stop" ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 58 2 ]
+        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_stop" ]
         %elapsed.2 = local;
-        symbol [ elapsed %elapsed.2 65 6 13 ];
-        symbol [ Sys %tmp.112 65 16 19 ];
+        symbol [ elapsed %elapsed.2 58 6 13 ];
+        symbol [ Sys %tmp.112 58 16 19 ];
         %tmp.112 = getm $.Toybox.System;
-        symbol [ getTimer %tmp.113 65 20 28 ];
+        symbol [ getTimer %tmp.113 58 20 28 ];
         %tmp.113 = getv function %tmp.112 :getTimer;
         %tmp.114 = invoke %tmp.112 %tmp.113();
-        symbol [ mVerShowTime %tmp.116 65 33 45 ];
+        symbol [ mVerShowTime %tmp.116 58 33 45 ];
         %tmp.116 = getv ? :mVerShowTime;
         %tmp.117 = sub %tmp.114 %tmp.116;
         lputv %elapsed.2 %tmp.117;
-        symbol [ elapsed %elapsed.2 65 6 13 ];
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 66 8 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_8_68_8_if_stmt:
+        symbol [ elapsed %elapsed.2 58 6 13 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 59 8 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_8_61_8_if_stmt:
         %tmp.118 = 2500;
         %tmp.119 = lgetv %elapsed.2;
-        symbol [ elapsed %tmp.119 66 19 26 ];
+        symbol [ elapsed %tmp.119 59 19 26 ];
         %tmp.120 = gt %tmp.118 %tmp.119;
-        bf %tmp.120 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_8_68_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_8_68_8_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_28_68_8_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 67 3 ]
+        bf %tmp.120 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_8_61_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_8_61_8_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_28_61_8_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 60 3 ]
         %tmp.121 = lgetv %dc;
-        symbol [ dc %tmp.121 67 3 5 ];
-        symbol [ drawText %tmp.122 67 6 14 ];
+        symbol [ dc %tmp.121 60 3 5 ];
+        symbol [ drawText %tmp.122 60 6 14 ];
         %tmp.122 = getv function %tmp.121 :drawText;
-        symbol [ device %tmp.123 67 15 21 ];
+        symbol [ device %tmp.123 60 15 21 ];
         %tmp.123 = getm $.View0DeviceVars;
-        symbol [ VersionX %tmp.124 67 22 30 ];
+        symbol [ VersionX %tmp.124 60 22 30 ];
         %tmp.124 = getv %tmp.123 :VersionX;
-        symbol [ device %tmp.125 67 32 38 ];
+        symbol [ device %tmp.125 60 32 38 ];
         %tmp.125 = getm $.View0DeviceVars;
-        symbol [ VersionY %tmp.126 67 39 47 ];
+        symbol [ VersionY %tmp.126 60 39 47 ];
         %tmp.126 = getv %tmp.125 :VersionY;
-        symbol [ device %tmp.127 67 49 55 ];
+        symbol [ device %tmp.127 60 49 55 ];
         %tmp.127 = getm $.View0DeviceVars;
-        symbol [ VersionFont %tmp.128 67 56 67 ];
+        symbol [ VersionFont %tmp.128 60 56 67 ];
         %tmp.128 = getv %tmp.127 :VersionFont;
-        symbol [ mVersion %tmp.130 67 69 77 ];
+        symbol [ mVersion %tmp.130 60 69 77 ];
         %tmp.130 = getv ? :mVersion;
-        symbol [ device %tmp.131 67 79 85 ];
+        symbol [ device %tmp.131 60 79 85 ];
         %tmp.131 = getm $.View0DeviceVars;
-        symbol [ VersionJ %tmp.132 67 86 94 ];
+        symbol [ VersionJ %tmp.132 60 86 94 ];
         %tmp.132 = getv %tmp.131 :VersionJ;
         invoke %tmp.121 %tmp.122(%tmp.124, %tmp.126, %tmp.128, %tmp.130, %tmp.132);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_28_68_8_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_8_68_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_66_8_68_8_if_end:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 70 2 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_28_61_8_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_8_61_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_59_8_61_8_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 63 2 ]
         %tmp.133 = lgetv %dc;
-        symbol [ dc %tmp.133 70 2 4 ];
-        symbol [ setColor %tmp.134 70 5 13 ];
+        symbol [ dc %tmp.133 63 2 4 ];
+        symbol [ setColor %tmp.134 63 5 13 ];
         %tmp.134 = getv function %tmp.133 :setColor;
-        symbol [ Gfx %tmp.135 70 14 17 ];
+        symbol [ Gfx %tmp.135 63 14 17 ];
         %tmp.135 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.136 70 18 29 ];
+        symbol [ COLOR_GREEN %tmp.136 63 18 29 ];
         %tmp.136 = getv %tmp.135 :COLOR_GREEN;
-        symbol [ Gfx %tmp.137 70 31 34 ];
+        symbol [ Gfx %tmp.137 63 31 34 ];
         %tmp.137 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.138 70 35 46 ];
+        symbol [ COLOR_GREEN %tmp.138 63 35 46 ];
         %tmp.138 = getv %tmp.137 :COLOR_GREEN;
         invoke %tmp.133 %tmp.134(%tmp.136, %tmp.138);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 71 8 ]
-        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_stop" ]
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 64 8 ]
+        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_stop" ]
         %info.3 = local;
-        symbol [ info %info.3 71 12 16 ];
-        symbol [ Act %tmp.139 71 19 22 ];
+        symbol [ info %info.3 64 12 16 ];
+        symbol [ Act %tmp.139 64 19 22 ];
         %tmp.139 = getm $.Toybox.Activity;
-        symbol [ getActivityInfo %tmp.140 71 23 38 ];
+        symbol [ getActivityInfo %tmp.140 64 23 38 ];
         %tmp.140 = getv function %tmp.139 :getActivityInfo;
         %tmp.141 = invoke %tmp.139 %tmp.140();
         lputv %info.3 %tmp.141;
-        symbol [ info %info.3 71 12 16 ];
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 73 8 ]
-        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_stop" ]
+        symbol [ info %info.3 64 12 16 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 66 8 ]
+        [ "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_start" "C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_stop" ]
         %time.4 = local;
-        symbol [ time %time.4 73 12 16 ];
+        symbol [ time %time.4 66 12 16 ];
         %tmp.142 = 0;
         lputv %time.4 %tmp.142;
-        symbol [ time %time.4 73 12 16 ];
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 74 8 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_8_87_8_if_stmt:
+        symbol [ time %time.4 66 12 16 ];
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 67 8 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_8_80_8_if_stmt:
         %tmp.143 = lgetv %info.3;
-        symbol [ info %tmp.143 74 12 16 ];
+        symbol [ info %tmp.143 67 12 16 ];
         %tmp.144 = null;
         %tmp.145 = ne %tmp.143 %tmp.144;
-        bf %tmp.145 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_8_87_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_8_87_8_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_26_87_8_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 75 12 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_12_77_12_if_stmt:
+        bf %tmp.145 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_8_80_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_8_80_8_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_26_80_8_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 68 12 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_12_70_12_if_stmt:
         %tmp.146 = lgetv %info.3;
-        symbol [ info %tmp.146 75 16 20 ];
+        symbol [ info %tmp.146 68 16 20 ];
         %tmp.147 = as %tmp.146 { (!Null) };
-        symbol [ timerTime %tmp.148 75 21 30 ];
+        symbol [ timerTime %tmp.148 68 21 30 ];
         %tmp.148 = getv %tmp.147 :timerTime;
         %tmp.149 = null;
         %tmp.150 = ne %tmp.148 %tmp.149;
-        bf %tmp.150 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_12_77_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_12_77_12_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_40_77_12_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 76 16 ]
+        bf %tmp.150 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_12_70_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_12_70_12_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_40_70_12_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 69 16 ]
         %tmp.151 = lgetv %info.3;
-        symbol [ info %tmp.151 76 23 27 ];
+        symbol [ info %tmp.151 69 23 27 ];
         %tmp.152 = as %tmp.151 { (!Null) };
-        symbol [ timerTime %tmp.153 76 28 37 ];
+        symbol [ timerTime %tmp.153 69 28 37 ];
         %tmp.153 = getv %tmp.152 :timerTime;
         %tmp.154 = 1000;
         %tmp.155 = div %tmp.153 %tmp.154;
         lputv %time.4 %tmp.155;
-        symbol [ time %time.4 76 16 20 ];
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_40_77_12_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_12_77_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_75_12_77_12_if_end:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 78 12 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_12_80_12_if_stmt:
+        symbol [ time %time.4 69 16 20 ];
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_40_70_12_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_12_70_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_68_12_70_12_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 71 12 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_12_73_12_if_stmt:
         %tmp.156 = lgetv %info.3;
-        symbol [ info %tmp.156 78 16 20 ];
+        symbol [ info %tmp.156 71 16 20 ];
         %tmp.157 = as %tmp.156 { (!Null) };
-        symbol [ currentHeartRate %tmp.158 78 21 37 ];
+        symbol [ currentHeartRate %tmp.158 71 21 37 ];
         %tmp.158 = getv %tmp.157 :currentHeartRate;
         %tmp.159 = null;
         %tmp.160 = ne %tmp.158 %tmp.159;
-        bf %tmp.160 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_12_80_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_12_80_12_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_47_80_12_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 79 13 ]
+        bf %tmp.160 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_12_73_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_12_73_12_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_47_73_12_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 72 13 ]
         %tmp.161 = lgetv %dc;
-        symbol [ dc %tmp.161 79 13 15 ];
-        symbol [ fillCircle %tmp.162 79 16 26 ];
+        symbol [ dc %tmp.161 72 13 15 ];
+        symbol [ fillCircle %tmp.162 72 16 26 ];
         %tmp.162 = getv function %tmp.161 :fillCircle;
-        symbol [ device %tmp.163 79 27 33 ];
+        symbol [ device %tmp.163 72 27 33 ];
         %tmp.163 = getm $.View0DeviceVars;
-        symbol [ HRX %tmp.164 79 34 37 ];
+        symbol [ HRX %tmp.164 72 34 37 ];
         %tmp.164 = getv %tmp.163 :HRX;
-        symbol [ device %tmp.165 79 39 45 ];
+        symbol [ device %tmp.165 72 39 45 ];
         %tmp.165 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.166 79 46 56 ];
+        symbol [ IndicatorY %tmp.166 72 46 56 ];
         %tmp.166 = getv %tmp.165 :IndicatorY;
-        symbol [ mIndRad %tmp.168 79 58 65 ];
+        symbol [ mIndRad %tmp.168 72 58 65 ];
         %tmp.168 = getv ? :mIndRad;
         %tmp.169 = 1;
         %tmp.170 = sub %tmp.168 %tmp.169;
         invoke %tmp.161 %tmp.162(%tmp.164, %tmp.166, %tmp.170);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_47_80_12_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_12_80_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_78_12_80_12_if_end:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 81 12 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_12_83_12_if_stmt:
-        symbol [ mFEC %tmp.172 81 16 20 ];
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_47_73_12_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_12_73_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_71_12_73_12_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 74 12 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_12_76_12_if_stmt:
+        symbol [ mFEC %tmp.172 74 16 20 ];
         %tmp.172 = getv ? :mFEC;
-        symbol [ fecSpeed %tmp.173 81 21 29 ];
+        symbol [ fecSpeed %tmp.173 74 21 29 ];
         %tmp.173 = getv %tmp.172 :fecSpeed;
         %tmp.174 = null;
         %tmp.175 = ne %tmp.173 %tmp.174;
-        bf %tmp.175 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_12_83_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_12_83_12_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_39_83_12_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 82 16 ]
+        bf %tmp.175 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_12_76_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_12_76_12_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_39_76_12_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 75 16 ]
         %tmp.176 = lgetv %dc;
-        symbol [ dc %tmp.176 82 16 18 ];
-        symbol [ fillCircle %tmp.177 82 19 29 ];
+        symbol [ dc %tmp.176 75 16 18 ];
+        symbol [ fillCircle %tmp.177 75 19 29 ];
         %tmp.177 = getv function %tmp.176 :fillCircle;
-        symbol [ device %tmp.178 82 30 36 ];
+        symbol [ device %tmp.178 75 30 36 ];
         %tmp.178 = getm $.View0DeviceVars;
-        symbol [ FECX %tmp.179 82 37 41 ];
+        symbol [ FECX %tmp.179 75 37 41 ];
         %tmp.179 = getv %tmp.178 :FECX;
-        symbol [ device %tmp.180 82 43 49 ];
+        symbol [ device %tmp.180 75 43 49 ];
         %tmp.180 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.181 82 50 60 ];
+        symbol [ IndicatorY %tmp.181 75 50 60 ];
         %tmp.181 = getv %tmp.180 :IndicatorY;
-        symbol [ mIndRad %tmp.183 82 62 69 ];
+        symbol [ mIndRad %tmp.183 75 62 69 ];
         %tmp.183 = getv ? :mIndRad;
         %tmp.184 = 1;
         %tmp.185 = sub %tmp.183 %tmp.184;
         invoke %tmp.176 %tmp.177(%tmp.179, %tmp.181, %tmp.185);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_39_83_12_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_12_83_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_12_83_12_if_end:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 84 12 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_stmt:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_16_84_51_begin:
-        symbol [ mHasPower %tmp.187 84 16 25 ];
-        %tmp.187 = getv ? :mHasPower;
-        bf %tmp.187 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_30_84_51_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_39_76_12_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_12_76_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_12_76_12_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 77 12 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_stmt:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_16_77_81_begin:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_17_77_55_begin:
+        symbol [ IS_PWR_NATIVE %tmp.187 77 17 30 ];
+        %tmp.187 = getv ? :IS_PWR_NATIVE;
+        bf %tmp.187 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_64_77_81_false;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_34_77_55_true:
         %tmp.188 = lgetv %info.3;
-        symbol [ info %tmp.188 84 30 34 ];
+        symbol [ info %tmp.188 77 34 38 ];
         %tmp.189 = as %tmp.188 { (!Null) };
-        symbol [ currentPower %tmp.190 84 35 47 ];
+        symbol [ currentPower %tmp.190 77 39 51 ];
         %tmp.190 = getv %tmp.189 :currentPower;
         %tmp.191 = null;
         %tmp.192 = ne %tmp.190 %tmp.191;
         push %tmp.192;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_30_84_51_end:
-        %tmp.193 = phi [%tmp.187 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_16_84_51_begin] [%tmp.192 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_30_84_51_true] [%tmp.193 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_30_84_51_end];
-        bf %tmp.193 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_57_86_12_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 85 13 ]
-        %tmp.194 = lgetv %dc;
-        symbol [ dc %tmp.194 85 13 15 ];
-        symbol [ fillCircle %tmp.195 85 16 26 ];
-        %tmp.195 = getv function %tmp.194 :fillCircle;
-        symbol [ device %tmp.196 85 27 33 ];
-        %tmp.196 = getm $.View0DeviceVars;
-        symbol [ PowerX %tmp.197 85 34 40 ];
-        %tmp.197 = getv %tmp.196 :PowerX;
-        symbol [ device %tmp.198 85 42 48 ];
-        %tmp.198 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.199 85 49 59 ];
-        %tmp.199 = getv %tmp.198 :IndicatorY;
-        symbol [ mIndRad %tmp.201 85 61 68 ];
-        %tmp.201 = getv ? :mIndRad;
-        %tmp.202 = 1;
-        %tmp.203 = sub %tmp.201 %tmp.202;
-        invoke %tmp.194 %tmp.195(%tmp.197, %tmp.199, %tmp.203);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_57_86_12_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_84_12_86_12_if_end:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_26_87_8_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_8_87_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_74_8_87_8_if_end:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_34_77_55_end:
+        %tmp.193 = phi [%tmp.187 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_17_77_55_begin] [%tmp.192 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_34_77_55_true] [%tmp.193 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_34_77_55_end];
+        bt %tmp.193 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_true;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_64_77_81_false:
+        symbol [ mFEC %tmp.195 77 64 68 ];
+        %tmp.195 = getv ? :mFEC;
+        symbol [ fecPower %tmp.196 77 69 77 ];
+        %tmp.196 = getv %tmp.195 :fecPower;
+        %tmp.197 = null;
+        %tmp.198 = ne %tmp.196 %tmp.197;
+        push %tmp.198;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_64_77_81_end:
+        %tmp.199 = phi [%tmp.193 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_16_77_81_begin] [%tmp.198 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_64_77_81_false] [%tmp.199 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_64_77_81_end];
+        bf %tmp.199 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_88_79_12_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 78 13 ]
+        %tmp.200 = lgetv %dc;
+        symbol [ dc %tmp.200 78 13 15 ];
+        symbol [ fillCircle %tmp.201 78 16 26 ];
+        %tmp.201 = getv function %tmp.200 :fillCircle;
+        symbol [ device %tmp.202 78 27 33 ];
+        %tmp.202 = getm $.View0DeviceVars;
+        symbol [ PowerX %tmp.203 78 34 40 ];
+        %tmp.203 = getv %tmp.202 :PowerX;
+        symbol [ device %tmp.204 78 42 48 ];
+        %tmp.204 = getm $.View0DeviceVars;
+        symbol [ IndicatorY %tmp.205 78 49 59 ];
+        %tmp.205 = getv %tmp.204 :IndicatorY;
+        symbol [ mIndRad %tmp.207 78 61 68 ];
+        %tmp.207 = getv ? :mIndRad;
+        %tmp.208 = 1;
+        %tmp.209 = sub %tmp.207 %tmp.208;
+        invoke %tmp.200 %tmp.201(%tmp.203, %tmp.205, %tmp.209);
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_88_79_12_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_77_12_79_12_if_end:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_26_80_8_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_8_80_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_67_8_80_8_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 81 8 ]
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_8_84_8_if_stmt:
+        symbol [ mMO2 %tmp.211 81 12 16 ];
+        %tmp.211 = getv ? :mMO2;
+        symbol [ _eventCount %tmp.212 81 17 28 ];
+        %tmp.212 = getv %tmp.211 :_eventCount;
+        %tmp.213 = null;
+        %tmp.214 = ne %tmp.212 %tmp.213;
+        bf %tmp.214 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_8_84_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_8_84_8_if_true:
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_82_8_84_8_start:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 83 9 ]
+        %tmp.215 = lgetv %dc;
+        symbol [ dc %tmp.215 83 9 11 ];
+        symbol [ fillCircle %tmp.216 83 12 22 ];
+        %tmp.216 = getv function %tmp.215 :fillCircle;
+        symbol [ device %tmp.217 83 23 29 ];
+        %tmp.217 = getm $.View0DeviceVars;
+        symbol [ MO2X %tmp.218 83 30 34 ];
+        %tmp.218 = getv %tmp.217 :MO2X;
+        symbol [ device %tmp.219 83 36 42 ];
+        %tmp.219 = getm $.View0DeviceVars;
+        symbol [ IndicatorY %tmp.220 83 43 53 ];
+        %tmp.220 = getv %tmp.219 :IndicatorY;
+        symbol [ mIndRad %tmp.222 83 55 62 ];
+        %tmp.222 = getv ? :mIndRad;
+        %tmp.223 = 1;
+        %tmp.224 = sub %tmp.222 %tmp.223;
+        invoke %tmp.215 %tmp.216(%tmp.218, %tmp.220, %tmp.224);
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_82_8_84_8_stop:
+        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_8_84_8_if_end;
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_81_8_84_8_if_end:
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 86 8 ]
+        %tmp.225 = lgetv %dc;
+        symbol [ dc %tmp.225 86 8 10 ];
+        symbol [ setColor %tmp.226 86 11 19 ];
+        %tmp.226 = getv function %tmp.225 :setColor;
+        symbol [ Gfx %tmp.227 86 20 23 ];
+        %tmp.227 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.228 86 24 35 ];
+        %tmp.228 = getv %tmp.227 :COLOR_BLACK;
+        symbol [ Gfx %tmp.229 86 37 40 ];
+        %tmp.229 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.230 86 41 58 ];
+        %tmp.230 = getv %tmp.229 :COLOR_TRANSPARENT;
+        invoke %tmp.225 %tmp.226(%tmp.228, %tmp.230);
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 87 8 ]
+        %tmp.231 = self;
+        symbol [ format_elapsed_time %tmp.232 87 16 35 ];
+        %tmp.232 = getv function %tmp.231 :format_elapsed_time;
+        %tmp.233 = lgetv %time.4;
+        symbol [ time %tmp.233 87 36 40 ];
+        %tmp.234 = invoke %tmp.231 %tmp.232(%tmp.233);
+        symbol [ mTime ? 87 8 13 ];
+        putv self :mTime %tmp.234;
 [ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 88 8 ]
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_88_8_91_8_if_stmt:
-        symbol [ mMO2 %tmp.205 88 12 16 ];
-        %tmp.205 = getv ? :mMO2;
-        symbol [ _eventCount %tmp.206 88 17 28 ];
-        %tmp.206 = getv %tmp.205 :_eventCount;
-        %tmp.207 = null;
-        %tmp.208 = ne %tmp.206 %tmp.207;
-        bf %tmp.208 @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_88_8_91_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_88_8_91_8_if_true:
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_89_8_91_8_start:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 90 9 ]
-        %tmp.209 = lgetv %dc;
-        symbol [ dc %tmp.209 90 9 11 ];
-        symbol [ fillCircle %tmp.210 90 12 22 ];
-        %tmp.210 = getv function %tmp.209 :fillCircle;
-        symbol [ device %tmp.211 90 23 29 ];
-        %tmp.211 = getm $.View0DeviceVars;
-        symbol [ MO2X %tmp.212 90 30 34 ];
-        %tmp.212 = getv %tmp.211 :MO2X;
-        symbol [ device %tmp.213 90 36 42 ];
-        %tmp.213 = getm $.View0DeviceVars;
-        symbol [ IndicatorY %tmp.214 90 43 53 ];
-        %tmp.214 = getv %tmp.213 :IndicatorY;
-        symbol [ mIndRad %tmp.216 90 55 62 ];
-        %tmp.216 = getv ? :mIndRad;
-        %tmp.217 = 1;
-        %tmp.218 = sub %tmp.216 %tmp.217;
-        invoke %tmp.209 %tmp.210(%tmp.212, %tmp.214, %tmp.218);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_89_8_91_8_stop:
-        goto @C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_88_8_91_8_if_end;
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_88_8_91_8_if_end:
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 93 8 ]
-        %tmp.219 = lgetv %dc;
-        symbol [ dc %tmp.219 93 8 10 ];
-        symbol [ setColor %tmp.220 93 11 19 ];
-        %tmp.220 = getv function %tmp.219 :setColor;
-        symbol [ Gfx %tmp.221 93 20 23 ];
-        %tmp.221 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.222 93 24 35 ];
-        %tmp.222 = getv %tmp.221 :COLOR_BLACK;
-        symbol [ Gfx %tmp.223 93 37 40 ];
-        %tmp.223 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.224 93 41 58 ];
-        %tmp.224 = getv %tmp.223 :COLOR_TRANSPARENT;
-        invoke %tmp.219 %tmp.220(%tmp.222, %tmp.224);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 94 8 ]
-        %tmp.225 = self;
-        symbol [ format_elapsed_time %tmp.226 94 16 35 ];
-        %tmp.226 = getv function %tmp.225 :format_elapsed_time;
-        %tmp.227 = lgetv %time.4;
-        symbol [ time %tmp.227 94 36 40 ];
-        %tmp.228 = invoke %tmp.225 %tmp.226(%tmp.227);
-        symbol [ mTime ? 94 8 13 ];
-        putv self :mTime %tmp.228;
+        %tmp.235 = lgetv %dc;
+        symbol [ dc %tmp.235 88 8 10 ];
+        symbol [ drawText %tmp.236 88 11 19 ];
+        %tmp.236 = getv function %tmp.235 :drawText;
+        symbol [ device %tmp.237 88 20 26 ];
+        %tmp.237 = getm $.View0DeviceVars;
+        symbol [ TimeX %tmp.238 88 27 32 ];
+        %tmp.238 = getv %tmp.237 :TimeX;
+        symbol [ device %tmp.239 88 34 40 ];
+        %tmp.239 = getm $.View0DeviceVars;
+        symbol [ TimeY %tmp.240 88 41 46 ];
+        %tmp.240 = getv %tmp.239 :TimeY;
+        symbol [ device %tmp.241 88 48 54 ];
+        %tmp.241 = getm $.View0DeviceVars;
+        symbol [ TimeFont %tmp.242 88 55 63 ];
+        %tmp.242 = getv %tmp.241 :TimeFont;
+        symbol [ mTime %tmp.244 88 65 70 ];
+        %tmp.244 = getv ? :mTime;
+        symbol [ Gfx %tmp.245 88 72 75 ];
+        %tmp.245 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.246 88 76 95 ];
+        %tmp.246 = getv %tmp.245 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.235 %tmp.236(%tmp.238, %tmp.240, %tmp.242, %tmp.244, %tmp.246);
+[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 91 8 ]
+        symbol [ mViewAlert %tmp.248 91 8 18 ];
+        %tmp.248 = getv ? :mViewAlert;
+        symbol [ checkAlerts %tmp.249 91 19 30 ];
+        %tmp.249 = getv function %tmp.248 :checkAlerts;
+        %tmp.250 = lgetv %dc;
+        symbol [ dc %tmp.250 91 31 33 ];
+        invoke %tmp.248 %tmp.249(%tmp.250);
 [ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 95 8 ]
-        %tmp.229 = lgetv %dc;
-        symbol [ dc %tmp.229 95 8 10 ];
-        symbol [ drawText %tmp.230 95 11 19 ];
-        %tmp.230 = getv function %tmp.229 :drawText;
-        symbol [ device %tmp.231 95 20 26 ];
-        %tmp.231 = getm $.View0DeviceVars;
-        symbol [ TimeX %tmp.232 95 27 32 ];
-        %tmp.232 = getv %tmp.231 :TimeX;
-        symbol [ device %tmp.233 95 34 40 ];
-        %tmp.233 = getm $.View0DeviceVars;
-        symbol [ TimeY %tmp.234 95 41 46 ];
-        %tmp.234 = getv %tmp.233 :TimeY;
-        symbol [ device %tmp.235 95 48 54 ];
-        %tmp.235 = getm $.View0DeviceVars;
-        symbol [ TimeFont %tmp.236 95 55 63 ];
-        %tmp.236 = getv %tmp.235 :TimeFont;
-        symbol [ mTime %tmp.238 95 65 70 ];
-        %tmp.238 = getv ? :mTime;
-        symbol [ Gfx %tmp.239 95 72 75 ];
-        %tmp.239 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.240 95 76 95 ];
-        %tmp.240 = getv %tmp.239 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.229 %tmp.230(%tmp.232, %tmp.234, %tmp.236, %tmp.238, %tmp.240);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 98 8 ]
-        symbol [ mViewAlert %tmp.242 98 8 18 ];
-        %tmp.242 = getv ? :mViewAlert;
-        symbol [ checkAlerts %tmp.243 98 19 30 ];
-        %tmp.243 = getv function %tmp.242 :checkAlerts;
-        %tmp.244 = lgetv %dc;
-        symbol [ dc %tmp.244 98 31 33 ];
-        invoke %tmp.242 %tmp.243(%tmp.244);
-[ "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc" 102 8 ]
-        %tmp.245 = lgetv %dc;
-        symbol [ dc %tmp.245 102 8 10 ];
-        symbol [ setColor %tmp.246 102 11 19 ];
-        %tmp.246 = getv function %tmp.245 :setColor;
-        symbol [ Gfx %tmp.247 102 20 23 ];
-        %tmp.247 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.248 102 24 35 ];
-        %tmp.248 = getv %tmp.247 :COLOR_GREEN;
-        symbol [ Gfx %tmp.249 102 37 40 ];
-        %tmp.249 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.250 102 41 52 ];
-        %tmp.250 = getv %tmp.249 :COLOR_BLACK;
-        invoke %tmp.245 %tmp.246(%tmp.248, %tmp.250);
-C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_45_26_103_4_stop:
+        %tmp.251 = lgetv %dc;
+        symbol [ dc %tmp.251 95 8 10 ];
+        symbol [ setColor %tmp.252 95 11 19 ];
+        %tmp.252 = getv function %tmp.251 :setColor;
+        symbol [ Gfx %tmp.253 95 20 23 ];
+        %tmp.253 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.254 95 24 35 ];
+        %tmp.254 = getv %tmp.253 :COLOR_GREEN;
+        symbol [ Gfx %tmp.255 95 37 40 ];
+        %tmp.255 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.256 95 41 52 ];
+        %tmp.256 = getv %tmp.255 :COLOR_BLACK;
+        invoke %tmp.251 %tmp.252(%tmp.254, %tmp.256);
+C_Users_rschm_OneDrive_Documents_GitHub_MoxyStepTest_source_MCycView0_mc_38_26_96_4_stop:
     }
 }
 [ @file = "C:\Users\rschm\OneDrive\Documents\GitHub\MoxyStepTest\source\MCycView0.mc"; @line = 1; ]

@@ -177,7 +177,7 @@ class MCycDelegate extends WatchUi.BehaviorDelegate {
             view = new MCycView0(mMO2, mFEC, mViewAlert);
         }
         else if (1 == index) {
-            view = new MCycView1(mMO2, mViewAlert);
+            view = new MCycView1(mMO2, mFEC, mViewAlert);
         }
         else {
             view = new MCycView2(mMO2, mFEC, mViewAlert);

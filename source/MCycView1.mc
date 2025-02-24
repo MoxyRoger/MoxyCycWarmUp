@@ -7,6 +7,7 @@ using View1DeviceVars as device;
 
 class MCycView1 extends Ui.View {
     hidden var mMO2;
+    hidden var mFEC;
     hidden var mViewAlert;
     hidden var mL1 = "SmO2";   
     hidden var mV1;
@@ -16,19 +17,12 @@ class MCycView1 extends Ui.View {
     hidden var mV3;
     hidden var mL4 = "Power";
     hidden var mV4;
-    hidden var mHasPower = true;
 
-    function initialize(mo2, alert) {
+    function initialize(mo2, fec, alert) {
         View.initialize();
         mMO2 = mo2;
+        mFEC = fec;
         mViewAlert = alert;
-
-        if(Act.getActivityInfo() has :currentPower) {
-    		mHasPower = true;
-    	}
-    	else {
-    		mHasPower = false;
-    	}
     }
 
     function onLayout(dc) {
@@ -95,7 +89,7 @@ class MCycView1 extends Ui.View {
         dc.drawText(device.L3X, device.L3Y, device.LFont, mL3, device.LJust);
         dc.drawText(device.V3X, device.V3Y, device.VFont, mV3, device.VJust);
 
-        if (mHasPower) {
+        if (IS_PWR_NATIVE) {
             if (info != null && info.currentPower != null) {
                 dc.setColor(Gfx.COLOR_BLACK, Gfx.COLOR_TRANSPARENT);
             	mV4 = info.currentPower.format("%d");	            
@@ -104,9 +98,19 @@ class MCycView1 extends Ui.View {
                 dc.setColor(Gfx.COLOR_LT_GRAY, Gfx.COLOR_TRANSPARENT);
             	mV4 = "";
             }
+        }
+        else {
+            if (mFEC.fecPower != null) {
+                dc.setColor(Gfx.COLOR_BLACK, Gfx.COLOR_TRANSPARENT);
+            	mV4 = mFEC.fecPower.format("%d");
+            }
+            else {
+                dc.setColor(Gfx.COLOR_LT_GRAY, Gfx.COLOR_TRANSPARENT);
+            	mV4 = "";
+            }
+        }
             dc.drawText(device.L4X, device.L4Y, device.LFont, mL4, device.LJust);
         	dc.drawText(device.V4X, device.V4Y, device.VFont, mV4, device.VJust);         
-        }
 
         // Update Alerts
         mViewAlert.checkAlerts(dc);

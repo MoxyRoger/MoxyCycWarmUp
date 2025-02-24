@@ -13,7 +13,6 @@ class MCycView0 extends Ui.View {
     hidden var mTime;
     hidden var mVersion;
     hidden var mVerShowTime;
-    hidden var mHasPower;
     hidden var mIndRad = 7;
 
     function initialize(mo2, fec, alert) {
@@ -21,12 +20,6 @@ class MCycView0 extends Ui.View {
         mMO2 = mo2;
         mFEC = fec;
         mViewAlert = alert;
-        if(Act.getActivityInfo() has :currentPower) {
-    		mHasPower = true;
-    	}
-    	else {
-    		mHasPower = false;
-    	}  	
     }
 
     function onLayout(dc) {
@@ -81,7 +74,7 @@ class MCycView0 extends Ui.View {
             if (mFEC.fecSpeed != null) {
                 dc.fillCircle(device.FECX, device.IndicatorY, mIndRad-1);
             }
-            if (mHasPower and info.currentPower != null) {
+            if ((IS_PWR_NATIVE && info.currentPower != null) || mFEC.fecPower != null ) {
             	dc.fillCircle(device.PowerX, device.IndicatorY, mIndRad-1);
             }
         }

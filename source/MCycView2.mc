@@ -7,7 +7,7 @@ using View2DeviceVars as device;
 
 class MCycView2 extends Ui.View {
     hidden var mSensor;
-    hidden var mFECListener;
+    hidden var mFEC;
     hidden var mViewAlert;
     hidden var mV1;
     hidden var mL2 = "Time"; 
@@ -21,7 +21,7 @@ class MCycView2 extends Ui.View {
     function initialize(sensor, fec, alert) {
         View.initialize();
         mSensor = sensor;
-        mFECListener = fec;
+        mFEC = fec;
         mViewAlert = alert;
     }
 
@@ -119,13 +119,23 @@ class MCycView2 extends Ui.View {
             dc.setColor(Gfx.COLOR_LT_GRAY, Gfx.COLOR_TRANSPARENT);    
         }
 
-        if (info != null) {
-            if (info.currentPower != null) {
+        if (IS_PWR_NATIVE) {
+            if (info != null) {
+                if (info.currentPower != null) {
+                    mL3 = "Current Power";
+                    mV3 = info.currentPower.format("%d");
+                    dc.setColor(Gfx.COLOR_BLACK, Gfx.COLOR_TRANSPARENT);
+                }
+            }
+        }
+        else {
+            if (mFEC.fecPower != null){
                 mL3 = "Current Power";
-                mV3 = info.currentPower.format("%d");
+                mV3 = mFEC.fecPower.format("%d");
                 dc.setColor(Gfx.COLOR_BLACK, Gfx.COLOR_TRANSPARENT);
             }
         }
+        
 
         dc.drawText(device.L3X, device.L3Y, device.LFont, mL3, device.LJust);
         dc.drawText(device.V3X, device.V3Y, device.VNumFont, mV3, device.VJust);
